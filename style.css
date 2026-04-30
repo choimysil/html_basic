@@ -1,0 +1,74 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .container {
+    background: white;
+    padding: 40px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  }
+  
+  h1 {
+    margin-bottom: 10px;
+  }
+  
+  p {
+    color: #555;
+    margin-bottom: 30px;
+  }
+  
+  .btn {
+    background: #4facfe;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+  
+  .btn:hover {
+    background: #3a8be0;
+    transform: translateY(-2px);
+  }
+
+  .btn + .btn {
+    margin-top: 12px;
+  }
+
+  .secondary {
+    background: #2f80ed;
+  }
+
+  .blue {
+    background: #1565c0;
+  }
+
+  .blue:hover {
+    background: #0d47a1;
+  }
+
+  .blue-new {
+    background: #0288d1;
+  }
+
+  .blue-new:hover {
+    background: #01579b;
+  }
+
+  .youtube {
+    background: #ff0000;
+  }
+
+  .youtube:hover {
+    background: #cc0000;
+  }

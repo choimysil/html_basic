@@ -1,0 +1,18 @@
+왼쪽 구조도(프로젝트 파일 구조)
+project
+├─ index.html
+├─ style.css
+├─ renderer.js
+├─ preload.js
+├─ main.js
+├─ package.json
+└─ 사용설명서
+
+프롬프트:
+ [발표자료(blue)] 버튼을 만들어서 이 버튼을 누르면, 적용할 PPTX 를 선택하게 되고, C:\reports\presentation_blue.thmx 적용되고, [새발표(blue)] 버튼을 만들어서, 이 버튼을 누르면, 
+ C:\reports\presentation_blue.thmx 적용된 새파일이 열리도록 전체소스를 수정해줘
+ 
+
+터미널에서 실행
+npm install
+npm start

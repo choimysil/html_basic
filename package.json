@@ -1,0 +1,36 @@
+{
+    "name": "oaok",
+    "version": "1.0.0",
+    "description": "",
+    "main": "main.js",
+    "scripts": {
+        "start": "electron .",
+        "start:웹": "live-server --browser=chrome",
+        "start:일렉트론": "electron .",
+        "build": "electron-builder"
+    },
+    "build": {
+        "appId": "com.oaok.yes2026",
+        "productName": "yes2026",
+        "win": {
+            "target": "portable",
+            "executableName": "yes2026"
+        },
+        "files": [
+            "main.js",
+            "preload.js",
+            "renderer.js",
+            "index.html",
+            "style.css"
+        ]
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs",
+    "devDependencies": {
+        "electron": "^41.2.1",
+        "electron-builder": "^26.8.1",
+        "live-server": "^1.2.2"
+    }
+}
